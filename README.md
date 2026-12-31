@@ -1,6 +1,6 @@
 # ModernPay Spring Boot 4 — Architecture Hexagonale & Java Moderne (17 → 25)
 
-[![ModernPay Spring Boot 4 CI](https://github.com)](https://github.com)
+[![ModernPay Spring Boot 4 CI](https://github.com/batobad/modernpay-spring-boot/actions/workflows/ci.yml/badge.svg)](https://github.com/batobad/modernpay-spring-boot/actions/workflows/ci.yml)
 
 Projet compagnon Web de [modernpay-core](https://github.com) illustrant comment intégrer un cœur métier en **Java pur (zéro framework)** au sein d'une **Architecture Hexagonale (Ports & Adapters)** avec **Spring Boot 4** et **Java 25**.
 
